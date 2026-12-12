@@ -39,4 +39,8 @@
   <url><loc>https://analyse-flotte.com/cgv/</loc><lastmod>2026-07-27</lastmod><priority>0.3</priority></url>
   <url><loc>https://analyse-flotte.com/plan-du-site/</loc><lastmod>2026-07-27</lastmod><priority>0.2</priority></url>
   <url><loc>https://analyse-flotte.com/blog/installation-traceur-gps/</loc><lastmod>2026-08-03</lastmod><priority>0.6</priority></url>
+  <url>
+    <loc>https://analyse-flotte.com/lexique/</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
 </urlset>
