@@ -193,3 +193,9 @@
 .blog-cta p { font-size: 16px; color: var(--muted); margin-bottom: 16px; }
 
 @media(max-width:860px) { .blog-grid { grid-template-columns: 1fr; } }
+
+/* Breadcrumb nav (fil d'Ariane) - added for SEO/UX */
+.breadcrumb{color:#94a3b8}
+.breadcrumb a{color:#1463ff;text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+.breadcrumb span{color:#64748b;font-weight:600}
