@@ -3,8 +3,3 @@
   [headers.values]
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
-
-[[redirects]]
-  from = "/villes/*"
-  to = "/"
-  status = 301
