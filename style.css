@@ -209,3 +209,6 @@ h3{font-size:20px;line-height:1.18}p{font-size:16px;line-height:1.6}.lead{font-s
 /* Hero plus vivant */
 .hero { background: linear-gradient(135deg, #eaf4ff 0%, #f0fff9 50%, #fff 100%); }
 .form-success{text-align:center;padding:20px 10px}.form-success-icon{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;font-size:30px;font-weight:900;display:grid;place-items:center;margin:0 auto 18px}.form-success h3{font-size:22px;margin-bottom:8px}.form-success p{font-size:16px;margin:0}
+
+/* Footer: un lien par ligne (evite les liens colles) */
+.footer-grid a:not(.logo){display:block;margin:4px 0}
