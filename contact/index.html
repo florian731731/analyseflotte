@@ -55,7 +55,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div>
           <h3>Email</h3>
           <a href="mailto:contact@analyse-flotte.com" class="ci-link">contact@analyse-flotte.com</a>
-          <p>Réponse sous 24h garantie</p>
+          <p>Réponse sous 24 h</p>
         </div>
       </div>
       <div class="ci-card reveal">
@@ -81,14 +81,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2>Décrivez votre besoin</h2>
         <p>Premier échange simple, sans engagement.</p>
       </div>
-      <form class="form" method="POST" action="https://api.web3forms.com/submit"><input type="hidden" name="access_key" value="10346822-8fc7-4c00-9c91-0d0ab0fca3c8"><input type="hidden" name="subject" value="Nouvelle demande d'analyse gratuite - Analyse Flotte"><input type="hidden" name="from_name" value="Site analyse-flotte.com"><input type="hidden" name="redirect" value="https://analyse-flotte.com/merci.html">
+      <form class="form" method="POST" action="https://api.web3forms.com/submit"><input type="hidden" name="access_key" value="10346822-8fc7-4c00-9c91-0d0ab0fca3c8"><input type="hidden" name="subject" value="Nouvelle demande d'analyse gratuite - Analyse Flotte"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off"><input type="hidden" name="from_name" value="Site analyse-flotte.com"><input type="hidden" name="redirect" value="https://analyse-flotte.com/merci.html">
         <div class="two">
-          <label>Prénom & Nom<input name="nom" required placeholder="Jean Dupont"></label>
+          <label>Prénom & Nom<input name="nom" autocomplete="name" required placeholder="Jean Dupont"></label>
           <label>Société<input name="societe" placeholder="Transport Dupont SARL"></label>
         </div>
         <div class="two">
-          <label>Téléphone<input name="telephone" required placeholder="07 XX XX XX XX"></label>
-          <label>Email<input type="email" name="email" placeholder="jean@dupont.fr"></label>
+          <label>Téléphone<input type="tel" name="telephone" autocomplete="tel" inputmode="tel" required placeholder="07 XX XX XX XX"></label>
+          <label>Email<input type="email" name="email" autocomplete="email" placeholder="jean@dupont.fr"></label>
         </div>
         <label>Nombre de véhicules
           <select name="vehicules">
@@ -110,6 +110,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <option>Autre</option>
           </select>
         </label>
+        <label>Avez-vous déjà un système de géolocalisation ?
+          <select name="systeme">
+            <option>Non, aucun pour l'instant</option>
+            <option>Oui, et je veux en changer</option>
+            <option>Oui, je veux équiper d'autres véhicules</option>
+            <option>Je ne sais pas</option>
+          </select>
+        </label>
         <label>Votre besoin principal
           <textarea name="message" placeholder="Ex : réduire les kilomètres inutiles, suivre les équipes terrain, améliorer les tournées de livraison..."></textarea>
         </label>
@@ -117,6 +125,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           🚀 Recevoir mon analyse gratuite
         </button>
         <p class="form-note" style="text-align:center;margin-top:12px">Premier échange simple · Pas de carte bleue · Pas d'engagement</p>
+        <p class="form-note" style="text-align:center;margin-top:8px;font-size:12.5px">Vos données servent uniquement à répondre à votre demande. <a href="/politique-confidentialite/">En savoir plus</a>.</p>
       </form>
     </div>
 
