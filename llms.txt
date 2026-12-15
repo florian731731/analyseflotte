@@ -9,6 +9,10 @@
 - [Analyse de flotte : méthode et indicateurs](https://analyse-flotte.com/analyse-de-flotte/)
 - [Prix d'un traceur GPS professionnel](https://analyse-flotte.com/prix-traceur-gps/)
 - [Traceur GPS filaire, OBD ou autonome](https://analyse-flotte.com/types-de-traceurs-gps/)
+- [Traceur GPS artisan et BTP](https://analyse-flotte.com/traceur-gps-artisan-btp/)
+- [Traceur GPS taxi et VTC](https://analyse-flotte.com/traceur-gps-taxi-vtc/)
+- [Traceur GPS sans abonnement](https://analyse-flotte.com/traceur-gps-sans-abonnement/)
+- [Désignation du conducteur](https://analyse-flotte.com/designation-conducteur-entreprise/)
 - [Questions fréquentes](https://analyse-flotte.com/questions-frequentes/)
 - [Lexique de la géolocalisation de flotte](https://analyse-flotte.com/lexique/)
 
