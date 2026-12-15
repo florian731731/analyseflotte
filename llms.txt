@@ -9,6 +9,7 @@
 - [Analyse de flotte : méthode et indicateurs](https://analyse-flotte.com/analyse-de-flotte/)
 - [Prix d'un traceur GPS professionnel](https://analyse-flotte.com/prix-traceur-gps/)
 - [Traceur GPS filaire, OBD ou autonome](https://analyse-flotte.com/types-de-traceurs-gps/)
+- [Questions fréquentes](https://analyse-flotte.com/questions-frequentes/)
 - [Lexique de la géolocalisation de flotte](https://analyse-flotte.com/lexique/)
 
 ## Secteurs et zones
