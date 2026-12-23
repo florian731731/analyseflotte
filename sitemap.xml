@@ -4,13 +4,13 @@
   <url><loc>https://analyse-flotte.com/</loc><lastmod>2026-12-14</lastmod><priority>1.0</priority></url>
   <url><loc>https://analyse-flotte.com/solutions/</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
   <url><loc>https://analyse-flotte.com/economies/</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority></url>
-  <url><loc>https://analyse-flotte.com/secteurs/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
-  <url><loc>https://analyse-flotte.com/secteurs/btp/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://analyse-flotte.com/secteurs/transport-logistique/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://analyse-flotte.com/secteurs/artisans-utilitaires/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://analyse-flotte.com/secteurs/maintenance-services-techniques/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://analyse-flotte.com/secteurs/pme-multi-vehicules/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://analyse-flotte.com/secteurs/paysagistes-espaces-verts/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://analyse-flotte.com/secteurs/</loc><lastmod>2026-12-23</lastmod><priority>0.8</priority></url>
+  <url><loc>https://analyse-flotte.com/secteurs/btp/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://analyse-flotte.com/secteurs/transport-logistique/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://analyse-flotte.com/secteurs/artisans-utilitaires/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://analyse-flotte.com/secteurs/maintenance-services-techniques/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://analyse-flotte.com/secteurs/pme-multi-vehicules/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://analyse-flotte.com/secteurs/paysagistes-espaces-verts/</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://analyse-flotte.com/a-propos/</loc><lastmod>2026-12-14</lastmod><priority>0.6</priority></url>
   <url><loc>https://analyse-flotte.com/contact/</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <!-- Blog -->
@@ -86,5 +86,17 @@
   <url>
     <loc>https://analyse-flotte.com/designation-conducteur-entreprise/</loc>
     <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://analyse-flotte.com/villes/moutiers/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://analyse-flotte.com/villes/ugine/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://analyse-flotte.com/villes/annecy/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

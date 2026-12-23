@@ -19,6 +19,9 @@
 ## Secteurs et zones
 - [Secteurs d'activité](https://analyse-flotte.com/secteurs/)
 - [Zones d'intervention](https://analyse-flotte.com/villes/)
+- [Moûtiers et Tarentaise](https://analyse-flotte.com/villes/moutiers/)
+- [Ugine et vallée de l'Arly](https://analyse-flotte.com/villes/ugine/)
+- [Annecy et Haute-Savoie](https://analyse-flotte.com/villes/annecy/)
 
 ## Contact
 - [Demander une analyse gratuite](https://analyse-flotte.com/contact/)
