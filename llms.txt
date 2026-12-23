@@ -13,7 +13,6 @@
 - [Traceur GPS taxi et VTC](https://analyse-flotte.com/traceur-gps-taxi-vtc/)
 - [Traceur GPS sans abonnement](https://analyse-flotte.com/traceur-gps-sans-abonnement/)
 - [Désignation du conducteur](https://analyse-flotte.com/designation-conducteur-entreprise/)
-- [Géolocalisation certifiée transport sanitaire 2027](https://analyse-flotte.com/blog/geolocalisation-transport-sanitaire-2027/)
 - [Questions fréquentes](https://analyse-flotte.com/questions-frequentes/)
 - [Lexique de la géolocalisation de flotte](https://analyse-flotte.com/lexique/)
 
